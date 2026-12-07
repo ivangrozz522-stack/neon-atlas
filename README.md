@@ -31,7 +31,11 @@ $env:NEON_ATLAS_WINDOW = '0x1234'
 dsh web --patch .dsh/tools/neon-atlas.cordis.yml
 ```
 
+Если `dsh` ещё не установлен, с установленным Node.js можно запустить ту же команду через `npx @deepseek-ai/dsh web --patch .dsh/tools/neon-atlas.cordis.yml`.
+
 В Harness появятся `mcp__neon_atlas__window_snapshot` и `mcp__neon_atlas__window_action`. Для первого прогона открой «Калькулятор», выбери его окно и попроси модель набрать `7 + 5 =`. Подтверждай предложенные клики в диалогах Windows.
+
+Для модели с поддержкой изображений добавь `'--images'` в `args` локальной копии файла Cordis и передай эту копию в `--patch`.
 
 Шаблон использует локальный Python из `.venv` и подключается через Cordis. [.dsh/tools/neon-atlas.cordis.yml](.dsh/tools/neon-atlas.cordis.yml) · [Документация DeepSeek Harness по MCP](https://deepseek-harness.github.io/deepseek-harness/en/guide/mcp-memory)
 
