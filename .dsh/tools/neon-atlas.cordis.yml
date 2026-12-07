@@ -1,0 +1,10 @@
+- insert:
+    - id: neon-atlas-desktop
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: neon_atlas
+        transport: stdio
+        command: .venv/Scripts/python.exe
+        args: ['-m', 'neon_atlas', 'mcp']
+        env: {}
+        cwd: !!js process.cwd()

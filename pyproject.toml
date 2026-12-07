@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neon-atlas-desktop"
+version = "0.1.0"
+description = "Window-scoped computer use for DeepSeek and MCP clients"
+requires-python = ">=3.10"
+readme = "README.md"
+license = {text = "MIT"}
+dependencies = [
+    "pywinauto>=0.6.9,<0.7; sys_platform == 'win32'",
+    "Pillow>=11.2.1; sys_platform == 'win32'",
+]
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.12,<2"]
+
+[project.scripts]
+neon-atlas = "neon_atlas.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["neon_atlas"]

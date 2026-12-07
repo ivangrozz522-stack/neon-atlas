@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "neon-atlas": {
+      "command": "C:\\path\\to\\neon-atlas\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "neon_atlas", "mcp", "--window", "0x1234"]
+    }
+  }
+}
